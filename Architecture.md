@@ -30,6 +30,7 @@ graph TD
     end
 
     H <--> D
+```
 註：上圖概念源自專案架構文件。
 核心模組說明 (Core Modules)
 1. Main Process (主進程)
