@@ -12,7 +12,7 @@ Neural-Hive 是一個專為開發者設計的桌面應用程式，旨在作為 *
 
 ### 🚀 入門指南 (Getting Started)
 如果不確定從哪裡開始，請依序閱讀以下章節：
-* **[[安裝指南 | Installation Guide]]** - 支援 Windows/macOS/Linux 的安裝步驟。
+* **[[安裝指南 | Installation]]** - 支援 Windows/macOS/Linux 的安裝步驟。
 * **[[快速開始 | Quick Start]]** - 在 5 分鐘內啟動您的第一個 Agent 叢集。
 * **[[配置說明 | Configuration]]** - API Key 設置與環境變數管理。
 
