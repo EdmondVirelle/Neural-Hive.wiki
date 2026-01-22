@@ -9,24 +9,24 @@ Neural Hive 採用基於 **Electron** 的多進程架構，將核心業務邏輯
 ```mermaid
 graph TD
     subgraph "Electron Application"
-        subgraph "Main Process (Node.js)"
-            A[Process Manager] --> B[node-pty (TTY Simulation)]
-            C[Regex Parser] --> A
-            D[IPC Handler]
+        subgraph "Main Process - Node.js"
+            A["Process Manager"] --> B["node-pty / TTY Simulation"]
+            C["Regex Parser"] --> A
+            D["IPC Handler"]
         end
 
-        subgraph "Renderer Process (Vue 3)"
-            E[Vue 3 UI] --> F[Pinia Store]
-            E --> G[xterm.js (Terminal View)]
-            F --> H[IPC Invoker]
+        subgraph "Renderer Process - Vue 3"
+            E["Vue 3 UI"] --> F["Pinia Store"]
+            E --> G["xterm.js / Terminal View"]
+            F --> H["IPC Invoker"]
         end
     end
 
-    B <--> I[External CLI Processes]
+    B <--> I["External CLI Processes"]
     subgraph "Agent Cluster"
-        I --> J[Claude Code]
-        I --> K[Gemini CLI]
-        I --> L[Aider / Others]
+        I --> J["Claude Code"]
+        I --> K["Gemini CLI"]
+        I --> L["Aider / Others"]
     end
 
     H <--> D
