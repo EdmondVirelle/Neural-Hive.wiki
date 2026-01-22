@@ -12,5 +12,5 @@
 ## 開發者
 - [[系統架構 | Architecture]]
 - [[程式碼結構 | Code Structure]]
-- [[如何新增 Agent | Adding New Agents]]
+- [[如何新增 Agent | Managing Agents]]
 - [[測試 | Testing]]
