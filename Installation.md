@@ -8,13 +8,11 @@
 
 ```bash
 # 複製專案
-git clone https://github.com/your-org/neural-hive.git
+git clone https://github.com/EdmondVirelle/neural-hive.git
 
 # 進入專案資料夾
 cd neural-hive
 ```
-
-> **注意：** 請將 URL 中的 `your-org` 替換為實際的 GitHub 使用者名稱或組織名稱 (例如 `EdmondVirelle`)。
 
 ## 2. 安裝依賴套件 (Install Dependencies)
 
