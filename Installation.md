@@ -8,7 +8,7 @@
 
 ```bash
 # 複製專案
-git clone https://github.com/EdmondVirelle/neural-hive.git
+git clone https://github.com/EdmondVirelle/Neural-Hive.git
 
 # 進入專案資料夾
 cd neural-hive
